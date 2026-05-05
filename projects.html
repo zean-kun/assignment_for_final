@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Zean Pacho</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(232,197,71,0.3);
+    }
+
+    .project-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .project-content {
+      padding: 1.5rem;
+    }
+
+    .project-tags {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .project-tag {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .project-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .project-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .project-link {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: color 0.2s;
+    }
+
+    .project-link:hover {
+      color: var(--white);
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">A P S.</a>
+  
+  
+  
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="experience.html">Experience</a></li>
+     <li><a href="hobbies.html">Hobbies</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <header class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="page-header-content">
+      <div class="section-label">My Work</div>
+      <h1>My <em>Projects</em></h1>
+      <p class="section-sub">A collection of websites, applications, and designs I've built or contributed to.</p>
+    </div>
+  </header>
+
+  <main style="padding: 4rem 3rem;">
+    <div class="projects-grid">
+      
+      <!-- Project Item 1 -->
+      <div class="project-card">
+        <img src="img/Screenshot 2026-05-05 105420.png" alt="Project Name" class="project-img">
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+          <h3 class="project-title">Coding For Fucntionality</h3>
+          <p class="project-desc">here the coding style or html coding for this porfolio</p>
+          <div class="project-links">
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Item 2 -->
+      <div class="project-card">
+        <img src="img/ga.png" alt="Project Name" class="project-img">
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">UI/UX</span>
+            <span class="project-tag">API</span>
+          </div>
+          <h3 class="project-title">Portfolio Dashboard</h3>
+          <p class="project-desc">Personal portfolio website with modern aesthetics, smooth animations, and mobile-first approach.</p>
+          <div class="project-links">
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Item 3 -->
+      <div class="project-card">
+        <img src="img/673501225_1675889256997221_5680479349410365237_n.jpg" alt="Project Name" class="project-img">
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="project-tag">PHP</span>
+            <span class="project-tag">MySQL</span>
+            
+            
+          </div>
+          <h3 class="project-title">Baranggay Management System</h3>
+          <p class="project-desc">Web-based system for managing Residence records, Bloter, and Asistant with admin panel.</p>
+          <div class="project-links">
+          </div>
+        </div>
+      </div>
+
+      <!-- Add more projects as needed -->
+
+    </div>
+  </main>
+</div>
+
+<footer>
+  <p>© 2026 Zean pacho · Built with HTML &amp; CSS · <a href="index.html">Back to top ↑</a></p>
+</footer>
+
+
+</body>
+</html>
